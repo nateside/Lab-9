@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Nate Siderius</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>About Me</h1>
+        <p>Welcome to my personal website!</p>
+    </header>
+
+    <nav>
+        <a href="#about">About Me</a>
+        <a href="#interests">My Interests</a>
+        <a href="#family">Family</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <main>
+
+        <section id="about">
+            <h2>Who I Am</h2>
+
+            <img src="sample-image.jpg"
+                 alt="A picture representing me"
+                 class="profile-image">
+
+            <p>
+                Hello! My name is Nate Siderius. I am a student
+                who enjoys learning new things and experiencing
+                everything life has to offer.
+
+                I try to approach life with a positive attitude
+                and appreciate the people and experiences that
+                make me who I am.
+            </p>
+        </section>
+
+        <section id="interests">
+            <h2>My Interests</h2>
+
+            <p>
+                There are several things that bring happiness
+                and excitement into my life.
+            </p>
+
+            <ul>
+                <li><strong>Football:</strong> I enjoy football
+                and the excitement, teamwork, and competition
+                that come with it.</li>
+
+                <li><strong>Music:</strong> Music is something
+                I enjoy and use to express myself.</li>
+
+                <li><strong>Spending time with family:</strong>
+                My family means a lot to me, and I value the
+                time I get to spend with them.</li>
+            </ul>
+        </section>
+
+        <section id="family">
+            <h2>My Roots and Family</h2>
+
+            <p>
+                My roots and where I come from are an important
+                part of who I am. Home is a place where I will
+                always belong, and my family is a huge part of
+                my life.
+
+                I am grateful to have a large, close family
+                that supports me and makes life meaningful.
+            </p>
+        </section>
+
+        <section id="contact">
+            <h2>Thanks for Visiting!</h2>
+
+            <p>
+                Thank you for taking the time to learn a little
+                bit about me. I hope you enjoyed my page!
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Nate Siderius | About Me</p>
+    </footer>
+
+</body>
+</html>
